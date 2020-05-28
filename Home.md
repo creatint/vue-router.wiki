@@ -1,5 +1,5 @@
 
-`    // 移除Home路由
+`
     Array.prototype.indexOf = function (val) {
         for(var i = 0; i < this.length; i++){
             if(this[i] === val){return i;}
